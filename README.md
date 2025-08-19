@@ -111,12 +111,3 @@ Focus areas:
 
 ---
 
-## Challenges & Solutions  
-
-- **Concurrent Connections** → Efficiently managed via `select()` & `epoll()`  
-- **Race Conditions** → Solved using pthread mutex locks  
-- **Thread Pool Design** → Used condition variables to avoid busy-waiting  
-- **Dynamic URL Parsing** → Implemented multi-level path & query handling  
-- **Load Testing** → Identified refusal thresholds, optimized backlog & pool size  
-
----
